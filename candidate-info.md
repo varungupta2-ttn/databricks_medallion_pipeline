@@ -2,10 +2,10 @@
 
 | Field | Value |
 |-------|-------|
-| **Candidate name** | _<your name>_ |
-| **Email** | _<your email>_ |
+| **Candidate name** | VARUN KUMAR GUPTA|
+| **Email** | varun.gupta2@tothenew.com |
 | **Assignment** | Databricks Medallion Architecture Pipeline (E-commerce) |
-| **Submission date** | _<YYYY-MM-DD>_ |
+| **Submission date** | 2026-08-31 |
 | **Role / Track** | Data Engineering |
 
 ## Submission overview
